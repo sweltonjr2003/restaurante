@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabor de Casa - Restaurante angolano com sabores autênticos, pedidos pelo WhatsApp e reservas de mesa.">
+  <title>Sabor de Casa | Restaurante Angolano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Sabor de Casa, início">
+        <span class="brand-mark">Sabor de Casa</span>
+        <span class="brand-sub">Restaurante Angolano</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+        <a href="#home">Início</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="cart-toggle" id="cartToggle" type="button" aria-expanded="false" aria-controls="cartPanel" aria-label="Abrir carrinho">
+        <i class="fas fa-bag-shopping" aria-hidden="true"></i>
+        <span>Carrinho</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-header">
+      <h2 id="cartTitle">Seu Pedido</h2>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="Fechar carrinho">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+    </div>
+    <p class="cart-lead">Revise os itens e finalize pelo WhatsApp.</p>
+    <div class="cart-items" id="cartItems" aria-live="polite"></div>
+    <div class="cart-empty" id="cartEmpty">Seu carrinho está vazio. Adicione um prato do cardápio.</div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cartTotal">0 AOA</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button">Finalizar pelo WhatsApp</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+
+  <main id="conteudo">
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cozinha angolana com alma</p>
+          <h1>Sabores que fazem você se sentir em casa.</h1>
+          <p class="hero-text">No Sabor de Casa, celebramos a gastronomia angolana com ingredientes locais, receitas autênticas e um toque contemporâneo. Peça seus favoritos ou reserve sua mesa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">Ver cardápio</a>
+            <a class="btn btn-secondary" href="#reservas">Reservar mesa</a>
+          </div>
+          <div class="hero-details">
+            <div><span class="detail-label">Local</span><span>Shopping Millennium</span></div>
+            <div><span class="detail-label">Horário</span><span>Hoje: 8h - 22h</span></div>
+            <div><span class="detail-label">Pedidos</span><span>WhatsApp rápido</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Ambiente acolhedor do restaurante Sabor de Casa" width="1470" height="980" loading="eager">
+            <figcaption class="hero-note">
+              <strong>Autêntico & acolhedor</strong>
+              <span>Do almoço em família ao jantar especial.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-menu" id="menu">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Destaques do cardápio</p>
+            <h2>Pratos com sabor de tradição</h2>
+          </div>
+          <p class="section-lead">Escolha um destaque, adicione ao carrinho e finalize seu pedido diretamente pelo WhatsApp.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="Moamba de Galinha servida com acompanhamentos" width="1469" height="980" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <p class="dish-category">Prato principal</p>
+              <h3>Moamba de Galinha</h3>
+              <p>Frango preparado com dendê, quiabo e especiarias, no verdadeiro sabor angolano.</p>
+              <div class="dish-footer">
+                <span class="dish-price" data-price="3500">3,500 AOA</span>
+                <button class="btn btn-primary btn-small add-to-cart" type="button" data-name="Moamba de Galinha" data-price="3500">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&auto=format&fit=crop&w=1528&q=80" alt="Calulu à Moda do Chefe" width="1528" height="1019" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <p class="dish-category">Especial da casa</p>
+              <h3>Calulu à Moda do Chefe</h3>
+              <p>Peixe seco com quiabo, berinjela e óleo de palma, preparado com cuidado artesanal.</p>
+              <div class="dish-footer">
+                <span class="dish-price" data-price="4200">4,200 AOA</span>
+                <button class="btn btn-primary btn-small add-to-cart" type="button" data-name="Calulu à Moda do Chefe" data-price="4200">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1527&q=80" alt="Doce de Ginguba" width="1527" height="1018" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <p class="dish-category">Sobremesa</p>
+              <h3>Doce de Ginguba</h3>
+              <p>Doce tradicional feito com amendoim e açúcar, perfeito para fechar a refeição.</p>
+              <div class="dish-footer">
+                <span class="dish-price" data-price="1800">1,800 AOA</span>
+                <button class="btn btn-primary btn-small add-to-cart" type="button" data-name="Doce de Ginguba" data-price="1800">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="sobre">
+      <div class="container about-grid">
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80" alt="Prato sendo preparado na cozinha" width="1374" height="916" loading="lazy">
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">Nossa história</p>
+          <h2>Tradição angolana, servida com carinho.</h2>
+          <p>O Sabor de Casa nasceu da paixão por compartilhar os sabores autênticos de Angola. Mantemos as raízes tradicionais enquanto incorporamos técnicas contemporâneas para criar experiências memoráveis.</p>
+          <p>Selecionamos ingredientes com cuidado, valorizando produtores locais e o frescor que cada prato merece. Cada refeição é um convite para sentir-se em casa.</p>
+          <div class="about-values">
+            <div class="value-item"><i class="fas fa-seedling" aria-hidden="true"></i><span>Ingredientes locais</span></div>
+            <div class="value-item"><i class="fas fa-utensils" aria-hidden="true"></i><span>Receitas autênticas</span></div>
+            <div class="value-item"><i class="fas fa-heart" aria-hidden="true"></i><span>Atendimento acolhedor</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-reserve" id="reservas">
+      <div class="container reserve-grid">
+        <div class="reserve-copy">
+          <p class="eyebrow">Reservas</p>
+          <h2>Garanta sua mesa no Sabor de Casa</h2>
+          <p>Planeando um almoço em família, encontro ou jantar especial? Reserve sua mesa e nós preparamos o ambiente ideal para receber você.</p>
+          <div class="reserve-info">
+            <div class="info-card">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <div><strong>Horário</strong><span>Seg-Sex: 8h - 22h<br>Sáb: 10h - 23h<br>Dom: 10h - 20h</span></div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+              <div><strong>Telefone / WhatsApp</strong><span>+244 929380982</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserve-form-wrap">
+          <form class="reserve-form" id="reserveForm" novalidate>
+            <div class="field">
+              <label for="name">Nome completo</label>
+              <input class="input" type="text" id="name" name="name" autocomplete="name" required placeholder="Seu nome">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="date">Data</label>
+                <input class="input" type="date" id="date" name="date" required>
+              </div>
+              <div class="field">
+                <label for="time">Hora</label>
+                <input class="input" type="time" id="time" name="time" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="people">Número de pessoas</label>
+              <select class="input" id="people" name="people" required>
+                <option value="1">1 pessoa</option>
+                <option value="2" selected>2 pessoas</option>
+                <option value="3">3 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="5+">5+ pessoas</option>
+              </select>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            <button class="btn btn-primary btn-block" type="submit">Reservar pelo WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <span class="brand-mark">Sabor de Casa</span>
+          <span class="brand-sub">Restaurante Angolano</span>
+        </a>
+        <p>Gastronomia angolana autêntica, com ingredientes locais e um ambiente feito para receber bem.</p>
+        <div class="social-links" aria-label="Redes sociais">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://wa.me/244929380982" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Horário</h3>
+        <p>Segunda - Sexta: 8h - 22h</p>
+        <p>Sábado: 10h - 23h</p>
+        <p>Domingo: 10h - 20h</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Shopping Millennium</p>
+        <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+244929380982">+244 929380982</a></p>
+        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:jenilsonfernandes23@gmail.com">jenilsonfernandes23@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Sabor de Casa. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/244929380982" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
